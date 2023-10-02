@@ -1,49 +1,56 @@
+# Welcome to MathLib-CPP 🚀
 
-     Welcome to mathlib-cpp: A Powerful C++ Math Library
+![MathLib-CPP Logo](https://marufhasan24.github.io/mathlib_wiki/gelary/mathlib-cpp.jpg)
 
+MathLib-CPP is an open-source C++ library for mathematical computation. Whether you're a developer, scientist, or math enthusiast, this library is your gateway to solving complex mathematical problems efficiently and accurately.
 
-Mathematics is the foundation of many scientific and engineering disciplines, and mathlib-cpp is here to empower your C++ projects with a wide range of mathematical functionalities. Whether you're working on numerical simulations, data analysis, or any mathematical application, mathlib-cpp is your trusted companion for solving complex mathematical problems efficiently and accurately.
+## Why MathLib-CPP?
 
-**Why Choose mathlib-cpp?**
+- **Powerful Math Tools**: MathLib-CPP provides a comprehensive set of mathematical functions and algorithms, making it a valuable asset for various applications.
 
-- **Robust Functionality**: mathlib-cpp offers a comprehensive suite of mathematical functions, from basic arithmetic operations to advanced calculus, algebra, and number theory.
+- **Performance-Optimized**: We've fine-tuned MathLib-CPP for speed and efficiency, ensuring that your mathematical computations are lightning-fast.
 
-- **Performance**: Our library is optimized for speed and efficiency, making it suitable for both small-scale computations and large-scale simulations.
+- **User-Friendly**: With a clean and easy-to-use API, MathLib-CPP is suitable for both beginners and experienced C++ developers.
 
-- **Ease of Use**: Designed with simplicity in mind, mathlib-cpp's intuitive API makes it accessible to both beginners and experienced developers.
+- **Open Source**: MathLib-CPP is an open-source project, and we welcome contributors from all backgrounds. Join us in making mathematical computation accessible to all!
 
-- **Open Source**: mathlib-cpp is open-source, enabling collaboration and contributions from the community. You can customize and extend the library to suit your specific needs.
+## Getting Started
 
-- **Reliability**: We've taken care to ensure the library's accuracy and robustness, so you can trust it for your critical calculations.
+Ready to dive in? Here's how to get started with MathLib-CPP:
 
-**Getting Started**
+1. **Installation**: Install MathLib-CPP by cloning this repository or downloading the latest release.
 
-To start harnessing the power of mathlib-cpp, follow these steps:
+   ```git
+   git clone https://github.com/MarufHasan24/mathlib-cpp.git
+   ```
 
-1. **Installation**: Download and install mathlib-cpp by following the installation instructions in our documentation.
+   or download the zip file from <https://github.com/MarufHasan24/mathlib-cpp/archive/refs/heads/master.zip>
 
-2. **Explore the Documentation**: Dive into our extensive documentation to discover the full range of functions and how to use them in your projects.
+2. **Tutorials**: Explore our [tutorials](https://marufhasan24.github.io/mathlib_wiki/cpp/example.html) to learn how to use MathLib-CPP effectively for various mathematical tasks.
 
-3. **Sample Code**: Check out our sample code and tutorials to see mathlib-cpp in action and get started quickly.
+3. **Contribute**: Want to contribute to MathLib-CPP? Check out our [Contribution Guidelines](CONTRIBUTING.md) to get started.
 
-4. **Community and Support**: Join our vibrant community of developers. If you have questions or need assistance, don't hesitate to ask in our forums or reach out for support.
+4. **Community**: Connect with fellow users and contributors on our Discord server: **mathlib**. We're here to help and collaborate!
 
-5. **Contribute**: If you're passionate about mathematics and C++ programming, consider contributing to mathlib-cpp. We welcome your contributions and ideas!
+## Documentation
 
-**Examples of What You Can Achieve with mathlib-cpp**
+For detailed information on MathLib-CPP, check out our [documentation](https://marufhasan24.github.io/mathlib_wiki/cpp/wiki.html).
 
-- Perform complex matrix operations with ease.
-- Solve differential equations numerically.
-- Calculate statistical measures for data analysis.
-- Find prime numbers, calculate factorials, and more with number theory functions.
-- Implement your own mathematical algorithms using mathlib-cpp's versatile tools.
+## Stay Updated
 
-Ready to unlock the full potential of mathematics in your C++ projects? Dive into mathlib-cpp today!
+Stay in the loop with MathLib-CPP updates and announcements:
 
-Visit our website for downloads, documentation, and community resources:
-[mathlib-cpp Official Website](https://www.mathlib-cpp.org)
+- Follow us on [GitHub](https://github.com/MarufHasan24/mathlib-cpp) to star the project and receive notifications.
+- Join our discussions on Discord server: mathlib to connect with the community.
 
-Start exploring mathlib-cpp and elevate your mathematical capabilities in C++!
+## Contributors
 
-Happy coding with mathlib-cpp!
+A big thank you to our contributors who have made MathLib-CPP better with their valuable contributions. You can find the list of contributors [here](https://github.com/MarufHasan24/mathlib-cpp/graphs/contributors).
 
+## License
+
+MathLib-CPP is released under the [MIT License](LICENSE). Feel free to use, modify, and distribute it as you see fit.
+
+Happy coding with MathLib-CPP! 🎉
+
+![MathLib-CPP in Action](https://marufhasan24.github.io/mathlib_wiki/gelary/mathlib-cpp.jpg)
