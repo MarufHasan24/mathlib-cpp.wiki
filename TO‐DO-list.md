@@ -1,1 +1,26 @@
-a list
+📋 **Community To-Do List**
+
+Looking to get involved and make a positive impact in our community? Check out our community To-Do List below and find opportunities to contribute your skills and enthusiasm!
+
+🌟 **Why Contribute?**
+- **Make a Difference:** Your contributions directly benefit our community and projects.
+- **Skill Development:** Gain valuable experience and improve your skills.
+- **Connect with Others:** Join a community of like-minded individuals.
+
+✅ **Current Tasks**:
+- record input and result
+- initialize moods
+- memorize any data on user request
+- integration and differentiation
+- Matrix and vector
+- complex number
+- Binomial calculation
+- inverse trigonometry
+- Dispersion and probability
+- Linear programming (math)
+- statistics
+- lot of conversations like (pound <---> kg, atm <---> pascle etc)
+- Binary calculation
+- Hexadecimal Calculation
+- Octal calculation
+- bug fixes (if you found)
