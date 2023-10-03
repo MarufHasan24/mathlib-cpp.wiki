@@ -1,5 +1,7 @@
 # Binary Operations
+
 **Written by:[raaz252](https://github.com/raaz252)**
+
 This C++ file provides various functions for performing binary calculations. This file use following header files:
 
 - `cmath`
