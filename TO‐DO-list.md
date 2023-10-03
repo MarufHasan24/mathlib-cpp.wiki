@@ -20,7 +20,7 @@ Looking to get involved and make a positive impact in our community? Check out o
 - Linear programming (math)
 - statistics
 - lot of conversations like (pound <---> kg, atm <---> pascle etc)
-- Binary calculation
+- Binary calculation ✔(done)
 - Hexadecimal Calculation
 - Octal calculation
 - bug fixes (if you found)
