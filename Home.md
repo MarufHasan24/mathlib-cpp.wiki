@@ -1,6 +1,6 @@
 # Welcome to MathLib-CPP 🚀
 
-![MathLib-CPP Logo](https://marufhasan24.github.io/mathlib_wiki/gelary/mathlib-cpp.jpg)
+![MathLib-CPP Logo](https://marufhasan24.github.io/mathlib_wiki/gallery/mathlib-cpp.jpg)
 
 MathLib-CPP is an open-source C++ library for mathematical computation. Whether you're a developer, scientist, or math enthusiast, this library is your gateway to solving complex mathematical problems efficiently and accurately.
 
@@ -53,4 +53,4 @@ MathLib-CPP is released under the [MIT License](LICENSE). Feel free to use, modi
 
 Happy coding with MathLib-CPP! 🎉
 
-![MathLib-CPP in Action](https://marufhasan24.github.io/mathlib_wiki/gelary/mathlib-cpp.jpg)
+![MathLib-CPP in Action](https://marufhasan24.github.io/mathlib_wiki/gallery/mathlib-cpp.jpg)
