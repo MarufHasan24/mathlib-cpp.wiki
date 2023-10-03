@@ -1,6 +1,6 @@
 # Welcome to MathLib-CPP 🚀
 
-<img src="https://marufhasan24.github.io/mathlib_wiki/gallery/mathlib-cpp.jpg" height="30vh" />
+<img src="https://marufhasan24.github.io/mathlib_wiki/gallery/mathlib-cpp.jpg" height="300px" />
 
 MathLib-CPP is an open-source C++ library for mathematical computation. Whether you're a developer, scientist, or math enthusiast, this library is your gateway to solving complex mathematical problems efficiently and accurately.
 
