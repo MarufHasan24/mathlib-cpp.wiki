@@ -1,6 +1,6 @@
 # Binary Operations
 
-**Written by:[raaz252](https://github.com/raaz252)**
+**Written by: [raaz252](https://github.com/raaz252) and [maruf hasan](https://github.com/MarufHasan24)**
 
 This C++ file provides various functions for performing binary calculations. This file use following header files:
 
