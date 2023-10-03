@@ -21,6 +21,6 @@ Looking to get involved and make a positive impact in our community? Check out o
 - statistics
 - lot of conversations like (pound <---> kg, atm <---> pascle etc)
 - Binary calculation ✔(done)
-- Hexadecimal Calculation
+- Hexadecimal Calculation ✔(done)
 - Octal calculation
 - bug fixes (if you found)
