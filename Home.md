@@ -30,7 +30,7 @@ Ready to dive in? Here's how to get started with MathLib-CPP:
 
 3. **Contribute**: Want to contribute to MathLib-CPP? Check out our [Contribution Guidelines](CONTRIBUTING.md) to get started.
 
-4. **Community**: Connect with fellow users and contributors on our Discord server: **mathlib**. We're here to help and collaborate!
+4. **Community**: Connect with fellow users and contributors on our [Discord server](https://discord.gg/NwjHcFHcC). We're here to help and collaborate!
 
 ## Documentation
 
@@ -41,7 +41,7 @@ For detailed information on MathLib-CPP, check out our [documentation](https://m
 Stay in the loop with MathLib-CPP updates and announcements:
 
 - Follow us on [GitHub](https://github.com/MarufHasan24/mathlib-cpp) to star the project and receive notifications.
-- Join our discussions on Discord server: mathlib to connect with the community.
+- Join our discussions on [Discord server](https://discord.gg/NwjHcFHcC) to connect with the community.
 
 ## Contributors
 
