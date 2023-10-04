@@ -1,6 +1,6 @@
 # Octal Number Conversion and Operations
 
-**Written by: [Raj Ojha](https://github.com/raaz252)
+**Written by: [Raj Ojha](https://github.com/raaz252)**
 
 This C++ namespace mlb provides a set of functions for working with octal numbers. Octal numbers are base-8 numbers, often represented with digits 0-7. 
 These functions allow you to perform various operations, including conversion between decimal and octal, addition, subtraction, multiplication, and division of octal numbers.
