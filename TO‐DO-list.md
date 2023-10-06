@@ -12,13 +12,13 @@ Looking to get involved and make a positive impact in our community? Check out o
 - initialize moods
 - memorize any data on user request
 - integration and differentiation
-- Matrix and vector
+- Matrix ✔(done) and vector
 - complex number ✔(done)
 - Binomial calculation
 - inverse trigonometry
 - Dispersion and probability
 - Linear programming (math)
-- statistics
+- statistics 📂(6 function added)
 - lot of conversations like (pound <---> kg, atm <---> pascle etc)
 - Binary calculation ✔(done)
 - Hexadecimal Calculation ✔(done)
